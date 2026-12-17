@@ -22,10 +22,8 @@ in Portugal between July 2015 and August 2017.
 
 ## Tools & Technologies
 
-- Microsoft Excel
-- PivotTables
-- Data Visualization
-- MySQL (in progress)
+- **Microsoft Excel:** PivotTables, conditional formulas, KPI dashboards and data visualization
+- **MySQL:** Data aggregation, CASE statements, GROUP BY, filtering and data validation
 
 ## Key Performance Indicators
 
@@ -46,9 +44,15 @@ in Portugal between July 2015 and August 2017.
   to 59.0% for travel agencies and tour operators.
 - City hotel bookings had a cancellation rate of 40.6%,
   compared to 27.0% for resort hotel bookings.
+- First-time guests had a cancellation rate of 36.78%, compared to 13.31% for repeat guests.
 
-## Next Steps
+## Business Recommendations
 
-- Validate the Excel findings using SQL.
-- Analyze customer segments and repeat guest behavior.
-- Develop additional business recommendations.
+- Test reservation reminders and special packages for guests who book several months in advance.
+- Encourage direct bookings through exclusive offers.
+- Explore loyalty incentives to encourage repeat stays.
+
+## Project Files
+
+- [SQL Analysis](hotel_booking_analysis.sql)
+- [Dashboard Preview](hotel-dashboard.png)
