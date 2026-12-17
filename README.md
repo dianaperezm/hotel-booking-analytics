@@ -9,6 +9,10 @@ to reduce cancellations and improve operations.
 This project analyzes 119,390 hotel reservations from two hotels
 in Portugal between July 2015 and August 2017.
 
+## Dashboard Preview
+
+![Hotel Booking Performance Dashboard](hotel-dashboard.png)
+
 ## Business Questions
 
 - How does booking lead time relate to cancellation rates?
