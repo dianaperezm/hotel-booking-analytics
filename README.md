@@ -56,3 +56,4 @@ in Portugal between July 2015 and August 2017.
 
 - [SQL Analysis](hotel_booking_analysis.sql)
 - [Dashboard Preview](hotel-dashboard.png)
+- [Excel Workbook](hotel_booking_analysis.xlsx)
